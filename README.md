@@ -18,3 +18,10 @@ Interactive **Reservoir Rock Properties** web app for modeling two-phase water-o
 pip install -r requirements.txt
 streamlit run main1.py
 ```
+
+---
+
+## Author & License
+
+**Omar Yilmaz** — Department of Petroleum Engineering, University of Kirkuk ([GitHub](https://github.com/Omar-Yilmaz))  
+Licensed under the [MIT License](./LICENSE).
